@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.academic_advisor_a.twa",
+        "sha256_cert_fingerprints": ["B3:CE:C2:A2:AA:26:F2:83:77:D3:6C:25:FA:2A:CE:4D:61:84:01:01:09:32:F9:45:03:98:08:F4:06:C7:7D:AE"]
+      }
+    }]
