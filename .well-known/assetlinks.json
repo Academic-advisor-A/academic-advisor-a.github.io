@@ -1,8 +1,22 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.academic_advisor_a.twa",
-        "sha256_cert_fingerprints": ["B3:CE:C2:A2:AA:26:F2:83:77:D3:6C:25:FA:2A:CE:4D:61:84:01:01:09:32:F9:45:03:98:08:F4:06:C7:7D:AE"]
-      }
-    }]
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.academic_advisor_a.student",
+      "sha256_cert_fingerprints": [
+        "01:B4:DB:DF:A1:9D:43:F0:48:F5:06:15:D6:7F:FD:42:A2:39:54:15:8A:A5:1D:23:D6:94:FF:01:AF:A5:E5:F9"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.academic_advisor_a.admin",
+      "sha256_cert_fingerprints": [
+        "3E:D1:42:1D:DC:9A:DF:75:10:E3:63:B5:F9:66:E6:6B:E8:E6:B7:36:B6:29:FC:A2:EC:63:28:44:5F:B1:93:A8"
+      ]
+    }
+  }
+]
